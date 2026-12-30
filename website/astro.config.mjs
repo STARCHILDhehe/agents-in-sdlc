@@ -788,6 +788,10 @@ export default defineConfig({
                   },
                 },
                 {
+                  label: '11. Design a five-layer anti-malware defense',
+                  link: '/real-world-development/app/11-five-layer-antimalware/',
+                },
+                {
                   label: 'Optional: Incorporate Foundry',
                   translations: {
                     'es-ES': 'Opcional: Incorporar Foundry',

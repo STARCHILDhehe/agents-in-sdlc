@@ -37,6 +37,7 @@ To keep the workshop focused, you'll create two PRs: star ratings, then filterin
 | [8. Create and merge the feature PR][ex8] | Review and merge | Review filtering, instructions, the skill, QA profile, and tests, then use Agent Merge for the second PR |
 | [9. Explore and create canvases][ex9] | Collaboration | Use Database Explorer, then create and test a repository-backed triage canvas |
 | [10. Wrap-up and next steps][ex10] | Summary | Review the workflow, artifacts, and further resources |
+| [11. Design a five-layer anti-malware defense][ex11] | Optional security exercise | Plan prevention, detection, containment, recovery, and governance controls |
 
 ## Prerequisites
 
@@ -70,5 +71,6 @@ Before attending this workshop, please ensure you have:
 [ex8]: 8-create-pull-request/
 [ex9]: 9-canvases/
 [ex10]: 10-review/
+[ex11]: 11-five-layer-antimalware/
 [install-git]: https://github.com/git-guides/install-git
 [callout-student-plan-education]: https://github.com/education/students
